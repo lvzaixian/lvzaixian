@@ -1,7 +1,9 @@
 ![Think. Build. Reflect. Share.](./coast.svg)
 
-**Where should an AI assistant stop?**
+**Hi, I’m Maxwell.**
 
-I’m exploring that question with two tools. [Mentor Skills](https://github.com/lvzaixian/baoyan-mentor-skills) helps you research potential advisors and draft a first email. You decide whether to send it. With [FormPilot](https://github.com/lvzaixian/FormPilot), I’m testing how a browser can suggest answers and let you review each field before it’s filled.
+I’m building a reading app. I write the code and pick the essays, mostly about how AI is changing the way we work and learn.
 
-Building AI-native tools too? Let’s talk at [maxwellbrookslv@gmail.com](mailto:maxwellbrookslv@gmail.com).
+I like to think out loud, so a lot of my journal entries are voice notes.
+
+Say hi at [maxwellbrookslv@gmail.com](mailto:maxwellbrookslv@gmail.com).
