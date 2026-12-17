@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1060" height="224" viewBox="0 0 1060 224" role="img" aria-labelledby="title desc">
+  <title id="title">Think. Build. Reflect. Share.</title>
+  <desc id="desc">A small sailboat passes a lighthouse on a calm blue coast.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="1" x2=".18" y2="0">
+      <stop stop-color="#f7f5ed"/>
+      <stop offset=".42" stop-color="#f8f3e8"/>
+      <stop offset="1" stop-color="#c9e1ec"/>
+    </linearGradient>
+    <linearGradient id="sea" x2=".12" y2="1">
+      <stop stop-color="#a7ccce"/>
+      <stop offset="1" stop-color="#438da1"/>
+    </linearGradient>
+    <linearGradient id="mist">
+      <stop stop-color="#f6f5ed"/>
+      <stop offset=".27" stop-color="#f6f5ed"/>
+      <stop offset=".38" stop-color="#f6f5ed" stop-opacity=".90"/>
+      <stop offset=".57" stop-color="#f6f5ed" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1060" height="224" rx="12"/></clipPath>
+    <path id="pine" d="M0 0l-4 10 2-1-4 7 3-1-5 9 7-2v7h2v-7l7 2-5-9 3 1-4-7 2 1z"/>
+    <path id="gull" d="M0 1q6-2 11 3Q15-2 23-2" fill="none" stroke="#2c5868" stroke-linecap="round" stroke-width="1.7"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1060" height="224" fill="url(#sky)"/>
+    <circle cx="722" cy="83" r="34" fill="#f18b65"/>
+    <g fill="#fffaf0" opacity=".78">
+      <path d="M426 63h49q20-11 42-4 19-9 51-1l57 5z"/>
+      <path d="M663 94l30-2 17 1 42-3 38 4zM770 51l29-3 16-5 25 3 32 5z"/>
+    </g>
+    <g>
+      <use xlink:href="#gull" transform="translate(579 45) rotate(-9)"/>
+      <use xlink:href="#gull" transform="translate(611 36) scale(.66)"/>
+      <use xlink:href="#gull" transform="translate(619 57) scale(.46) rotate(11)"/>
+    </g>
+    <path fill="#b5cfd1" d="M260 138l185-41 37 5 49-11 17 3 31-7 49 13 25 11 35 5 34 6 53-8 30-12 16-1 41-17 23 2 65-30 110 16v93H260z"/>
+    <path fill="#8ab2bc" d="M335 128l76-39 40 7 10-3 25 8 12-1 38 10 48 1 44 12 15 5 70 10H335z"/>
+    <path fill="#719eac" d="M702 139l37-8 36-1 16-9 19-4 44-13 27-3 50-22 75-21 54-3v89z"/>
+    <path fill="#457e90" d="M778 143l33-11 21-2 13-7 30-4 20-10 66-28 99-11v75z"/>
+    <path fill="url(#sea)" d="M308 138h752v86H308z"/>
+    <path fill="#66a4b2" d="M359 138h272l-79 6 110 1-200 10-103-6zM769 146l98-8h193v22l-164-11z"/>
+    <path fill="#367d92" d="M508 224l133-9 103 3 122-14 98-8 96-2v30z"/>
+    <path fill="#fff3d7" d="M638 139h134l-62 2 33 3-76 1 56-3zm21 12 47-3 61 1-50 2-11 2zm32 8 58-3-20 4 20 1-73 3 34-4zm21 8h60l-52 4-51-1zm-6 9 26-3 26 2-14 2zm-12 8 54-2 20 3-35-1-22 3zm20 10 38-4 16 2-33 2zm-18 10 53-4-12 4zm31 7 53-5-24 5z"/>
+    <g fill="none" stroke="#ebf4ed" stroke-linecap="round">
+      <path d="M488 166h53m20-24h92m-119 9h48m90 21h17m102-16h51m-73 27h14m17-11h38m-56 23h77m-128 24h82m12-64h21"/>
+      <path stroke-width="2.4" d="M469 195l54-3m2 21 81-2m43-32h31m111 32 92-6m-35-43h66m-136-18h27"/>
+    </g>
+    <g transform="translate(608 165)">
+      <path stroke="#21495f" stroke-width="1.5" d="M0-58V2"/>
+      <path fill="#fffdf3" d="M-3-52Q-10-28-39-3L-3-6zM4-41L24-8 4-5z"/>
+      <path fill="#c9e4e5" d="M-36-4Q-19-11-3-38v32z"/>
+      <path fill="#f47450" d="M1-58l13 4-13 3z"/>
+      <path fill="#173e55" d="M-35 0H30L19 7h-45z"/>
+      <path fill="#205f74" opacity=".45" d="M-30 10h58l-19 3 15 3h-50l38-3zm-1 11 42-2 8 2-25 2z"/>
+      <path fill="#f7f9ee" d="M-56 8h98L-8 10z"/>
+    </g>
+    <path fill="#2e6471" d="M1060 64l-34 14-20 2-42 17-24-2-38 8-30 15-22 3-11 14-38 10 68-2 47-8 144-7z"/>
+    <g fill="#2e6471">
+      <use xlink:href="#pine" transform="translate(888 95) scale(.6)"/>
+      <use xlink:href="#pine" transform="translate(898 88) scale(.78)"/>
+      <use xlink:href="#pine" transform="translate(906 94) scale(.52)"/>
+      <use xlink:href="#pine" transform="translate(963 74) scale(.98)"/>
+      <use xlink:href="#pine" transform="translate(974 76) scale(.72)"/>
+      <use xlink:href="#pine" transform="translate(984 60) scale(1.32)"/>
+      <use xlink:href="#pine" transform="translate(996 62)"/>
+    </g>
+    <g transform="translate(936 99)">
+      <path fill="#fff8e5" d="M-11 0l5-45H6l5 45zM-33-12h25V1h-25z"/>
+      <path fill="#a6c3c6" d="M2-45h4l5 45H1z"/>
+      <path fill="#173b50" d="M-9-46H9v3H-9zM-6-57H6v11H-6zM-2-35h3v5h-3zM-2-21h3v5h-3zM-2-8h5V0h-5zM-30-9h5v5h-5zM-19-9h5v5h-5z"/>
+      <path fill="#ec704e" d="M-10-56l10-7 10 7zM-37-12l6-6h21l2 6z"/>
+      <path stroke="#173b50" stroke-width="1.5" d="M0-60v-8"/>
+      <path fill="#ffdb83" d="M-4-54h3v6h-3zM1-54h3v6H1z"/>
+    </g>
+    <path fill="#204f5b" d="M1060 82l-52 8-27 12-23-6-51 3-21 17-27 8-11 17-21 5h67l15-7 103 4 48 17z"/>
+    <path fill="#447980" d="M880 126l34-18 18-1-33 15-17 18-21 2zM950 108l-6 6-25 8 12-10z"/>
+    <path fill="#194452" d="M1060 60l-62 20-30 26-19 11-8 14-39 14-5 9-31 9 97 5 97 25z"/>
+    <g fill="#143748">
+      <use xlink:href="#pine" transform="translate(1009 38) scale(1.7)"/>
+      <use xlink:href="#pine" transform="translate(1026 56) scale(1.35)"/>
+      <use xlink:href="#pine" transform="translate(1044 20) scale(2.5)"/>
+      <path d="M1060 62l-19 1-26 14-9 26-29 13-5 13-22 6-17 20-36 3-17 5-24 3 70 2 56 16-18 7-10 11-26 6-21 16h153z"/>
+    </g>
+    <path fill="#f5f6e5" d="M778 147l58-3 58 3-53-1zM831 166h74l-26 2zm73 4 59 4h-33zm29 21 48-5-21 4zm-78 25 78-8-26 7z"/>
+    <path fill="#24546a" d="M832 183l27-6 16 6zm52 16 10-6 25 6z"/>
+    <rect width="1060" height="224" fill="url(#mist)"/>
+    <g font-family="Georgia, 'Times New Roman', serif" font-size="60" letter-spacing="-2">
+      <text x="46" y="99" fill="#153c50">Think. Build.</text>
+      <text x="44" y="166" fill="#21667a" font-style="italic">Reflect. Share.</text>
+    </g>
+  </g>
+</svg>
